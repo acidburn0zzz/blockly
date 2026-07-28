@@ -86,7 +86,7 @@
     "eslint-plugin-jsdoc": "^40.0.0",
     "google-closure-compiler": "^20230206.0.0",
     "google-closure-deps": "^20230206.0.0",
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-clang-format": "^1.0.27",
     "gulp-concat": "^2.6.1",
     "gulp-gzip": "^1.4.2",
@@ -103,16 +103,16 @@
     "json5": "^2.2.0",
     "markdown-tables-to-json": "^0.1.7",
     "mocha": "^10.0.0",
-    "patch-package": "^6.4.7",
+    "patch-package": "^8.0.1",
     "readline-sync": "^1.4.10",
     "rimraf": "^4.0.7",
     "selenium-standalone": "^8.0.3",
     "through2": "^4.0.2",
     "typescript": "^5.0.2",
-    "webdriverio": "^8.0.5",
+    "webdriverio": "^9.30.0",
     "yargs": "^17.2.1"
   },
   "dependencies": {
-    "jsdom": "21.1.1"
+    "jsdom": "30.0.0"
   }
 }
